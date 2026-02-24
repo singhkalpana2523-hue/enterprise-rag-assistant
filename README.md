@@ -94,7 +94,9 @@ GROQ_API_KEY=your_api_key_here
 Start Backend
 uvicorn app.main:app --reload
 Start Frontend
+
 streamlit run frontend.py
+```
 🔐 Privacy Considerations
 
 Documents are embedded and stored locally.
@@ -133,6 +135,3 @@ Kalpana Singh
 Artificial Intelligence & Full-Stack Developer
 
 
-```bash
-git clone https://github.com/YOUR_USERNAME/enterprise-rag-assistant.git
-cd enterprise-rag-assistant
