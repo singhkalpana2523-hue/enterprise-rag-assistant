@@ -105,7 +105,9 @@ Documents are embedded and stored locally.
 Only retrieved context is sent to the LLM.
 
 API-based LLM usage can be replaced with locally hosted models for enterprise deployments.
+
 ---
+
 📈 Future Improvements
 
 OCR integration for scanned PDFs
@@ -117,7 +119,9 @@ Authentication & role-based access
 Usage analytics dashboard
 
 Containerized deployment with Docker
+
 ---
+
 📚 What I Learned
 
 End-to-end RAG pipeline design
@@ -129,7 +133,9 @@ Tradeoffs between multi-document and single-document retrieval
 LLM grounding and hallucination mitigation
 
 Backend–frontend API orchestration
+
 ---
+
 👤 Author
 
 Kalpana Singh
